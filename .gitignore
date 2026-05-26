@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+nobg/
+*_nobg.png
+.DS_Store
+Thumbs.db
